@@ -16,4 +16,14 @@ Victoria - Environmental and Prop Artist
 Maddy - Character Artist 
 Jiening - Gameplay Designer 
 Zoey - UI/UX and Narrative Designer
-Jared Sutton - Composer
+
+Additional Credits:
+Fonts:
+https://www.1001fonts.com/zekton-free-font.html
+https://www.1001fonts.com/neuropolitical-font.html
+
+Star Field:
+https://assetstore.unity.com/packages/2d/textures-materials/sky/starfield-skybox-92717
+
+Lens Flare:
+https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-32351

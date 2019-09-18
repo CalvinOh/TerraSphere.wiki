@@ -10,11 +10,17 @@ Art Style - Cartoonish with a cell shader. Art Style more in line like astroneer
 Experience - We want the game to feel casual and relaxing while also helping bring a sense of accomplishment as you see the world slowly become teaming with life.
 
 Delegation
+
 Calvin - Gameplay Programmer 
+
 Pedro - Systems Programmer 
+
 Victoria - Environmental and Prop Artist 
+
 Maddy - Character Artist 
+
 Jiening - Gameplay Designer 
+
 Zoey - UI/UX and Narrative Designer
 
 Additional Credits:

@@ -18,7 +18,9 @@ Jiening - Gameplay Designer
 Zoey - UI/UX and Narrative Designer
 
 Additional Credits:
+
 Fonts:
+
 https://www.1001fonts.com/zekton-free-font.html
 https://www.1001fonts.com/neuropolitical-font.html
 

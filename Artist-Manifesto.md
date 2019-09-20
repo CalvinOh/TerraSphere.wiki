@@ -1,1 +1,1 @@
--Insert Manifesto Here-
+The art is primarily 3D and will include a mixture of space and natural elements like asteroids and plants while also needing a single character, terrain brushes, and particle effects to hopefully give the artist a wide variety of skills to show off.

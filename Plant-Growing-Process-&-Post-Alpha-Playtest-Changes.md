@@ -13,6 +13,6 @@ UI Changes:
 Art Changes:
 	Generally working towards one art style, we have decided on a low-detail, cartoonish full-color art style and will adjust all art assets according to fit this art style. Also replacing place holders with art and adding necessary art assets to deal with changes to gameplay and UI
 
-[img]https://i.imgur.com/p3T3Hof.png[/img]
+[Storyboard for Plant Process and Tutorial](https://i.imgur.com/p3T3Hof.png)
 
 
